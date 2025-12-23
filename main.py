@@ -5,6 +5,8 @@ MyBank = Bank("MyBank")
 
 aidos = Account("Aidos", 50000000)
 arai = Account("Arai", 1000000)
+cr7 = Account("Ronaldo", 2000)
+lm10 = Account("Messi", 500)
 
 MyBank.add_account(aidos)
 MyBank.add_account(arai)
